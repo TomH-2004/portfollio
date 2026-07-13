@@ -31,7 +31,10 @@
 }
 
 /* ─── Base ─── */
-html { scroll-behavior: smooth; }
+/* overflow-x on html as well as body: decorative glow-orbs are positioned
+   past the right edge (right: -60/-80px) and would otherwise let the page
+   scroll sideways on mobile even though body already clips */
+html { scroll-behavior: smooth; overflow-x: hidden; }
 
 body {
     background-color: var(--color-bg-primary);
@@ -550,5 +553,24 @@ body::after {
     .mobile-hide { display: none !important; }
     /* collapse side padding on mobile so nothing hugs the edge */
     section, nav, footer { padding-left: 1.25rem !important; padding-right: 1.25rem !important; }
+    /* nav's padding lives on the inner container — neutralise it so the
+       logo lines up with the section content instead of sitting 4rem in */
+    nav > div { padding-left: 0 !important; padding-right: 0 !important; }
     .purple-divider { margin-left: 1.25rem !important; margin-right: 1.25rem !important; }
+
+    /* project card footer: let the "interactive demo →" link wrap below
+       the tag row instead of being clipped off the right edge */
+    .terminal-footer {
+        flex-wrap: wrap;
+        gap: .6rem 1rem;
+    }
+    .terminal-footer > a { margin-left: auto; }
+
+    /* smaller terminal type so the sample output doesn't overflow the card */
+    .terminal-body { font-size: .72rem; padding: 1rem 1.15rem; }
+
+    /* keep the chat panel inside the viewport on narrow screens */
+    #chat-root { bottom: 1rem; right: 1rem; }
+    .chat-panel { width: min(320px, calc(100vw - 2rem)); }
+    .chat-callout { display: none; }
 }

@@ -106,6 +106,29 @@
         .lxc-err     { color: #f87171; }
         .lxc-val     { color: #c084fc; }
         .lxc-indent  { padding-left: 2.4rem; display: block; color: #6b7280; font-size: .75rem; }
+
+        /* ─── Mobile ─── */
+        @media (max-width: 640px) {
+            .demo-statusbar {
+                flex-wrap: wrap;
+                gap: .3rem 1rem;
+                font-size: .6rem;
+            }
+            .demo-output {
+                height: 320px;
+                padding: 1rem;
+                font-size: .72rem;
+                /* long command output / the `list` grid can be wider than the
+                   screen — let the terminal scroll sideways rather than clip */
+                overflow-x: auto;
+            }
+            .demo-input-row { padding: .6rem 1rem; gap: .4rem; }
+            .demo-prompt-label,
+            .demo-input { font-size: .72rem; }
+            .demo-run-btn { font-size: .62rem; padding: .28rem .5rem; }
+            .demo-suggestions { padding: .55rem 1rem; }
+            .demo-suggestion { font-size: .6rem; }
+        }
     </style>
 </head>
 <body>
