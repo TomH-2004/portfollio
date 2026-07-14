@@ -175,25 +175,25 @@
             </div>
         </div>
 
-        {{-- Project 2 --}}
+        {{-- Project 2: StockShark --}}
         <div class="terminal-card">
             <div class="project-header">
                 <div class="terminal-titlebar">
                     <span class="t-dot t-dot-red"></span>
                     <span class="t-dot t-dot-yellow"></span>
                     <span class="t-dot t-dot-green"></span>
-                    <span class="t-filename">analytics-pipeline / worker.py</span>
+                    <span class="t-filename">stockshark / search.rs</span>
                 </div>
                 <div class="project-summary">
                     <div>
-                        <p class="text-[.95rem] font-semibold text-[#f0f0f0]">Analytics Pipeline</p>
-                        <p class="text-[.78rem] text-[#9ca3af] mt-[2px]">Real-time event streaming &amp; aggregation at scale</p>
+                        <p class="text-[.95rem] font-semibold text-[#f0f0f0]">StockShark</p>
+                        <p class="text-[.78rem] text-[#9ca3af] mt-[2px]">A 2700+ rated chess engine written in Rust</p>
                     </div>
                     <div class="flex items-center gap-3">
                         <div class="flex gap-1.5 flex-wrap justify-end">
-                            <span class="tag">Python</span>
-                            <span class="tag">Kafka</span>
-                            <span class="tag">PostgreSQL</span>
+                            <span class="tag">Rust</span>
+                            <span class="tag">Bitboards</span>
+                            <span class="tag">UCI</span>
                         </div>
                         <span class="project-chevron">▶</span>
                     </div>
@@ -201,13 +201,24 @@
             </div>
             <div class="project-body">
                 <div class="terminal-body">
-                    <div><span class="t-prompt">~$</span> <span class="t-cmd">python worker.py --queue events</span></div>
-                    <span class="t-out t-comment"># connecting to kafka broker...</span>
-                    <span class="t-out"><span class="t-success">connected</span>  broker=kafka:9092  partitions=12</span>
-                    <span class="t-out">consuming <span class="t-hl">user.events</span> topic</span>
-                    <span class="t-out">processed  <span class="t-success">14,823</span> events  errors=<span class="t-success">0</span>  lag=<span class="t-warn">2ms</span></span>
-                    <span class="t-out">processed  <span class="t-success">29,441</span> events  errors=<span class="t-success">0</span>  lag=<span class="t-warn">1ms</span></span>
+                    <div><span class="t-prompt">~$</span> <span class="t-cmd">cargo run --release -- --uci</span></div>
+                    <span class="t-out t-comment"># iterative deepening alpha-beta search</span>
+                    <span class="t-out"><span class="t-hl">info</span> depth 8  score cp <span class="t-success">+34</span>  nodes <span class="t-success">1,284,301</span></span>
+                    <span class="t-out"><span class="t-hl">info</span> depth 10 score cp <span class="t-success">+41</span>  nodes <span class="t-success">9,772,140</span></span>
+                    <span class="t-out"><span class="t-hl">info</span> pv <span class="t-hl">e2e4 e7e5 g1f3 b8c6 f1b5</span></span>
+                    <span class="t-out">bestmove <span class="t-success">e2e4</span>  <span class="t-warn">time 1.2s</span></span>
                     <div class="mt-1"><span class="t-prompt">~$</span> <span class="t-cursor"></span></div>
+                </div>
+                <div class="terminal-footer">
+                    <div class="flex gap-1.5 flex-wrap">
+                        <span class="tag">alpha-beta</span>
+                        <span class="tag">Zobrist</span>
+                        <span class="tag">egui</span>
+                    </div>
+                    <a href="/projects/stockshark"
+                       class="font-mono text-xs text-[#a855f7] hover:text-[#c084fc] transition-colors no-underline flex items-center gap-1">
+                        project details →
+                    </a>
                 </div>
             </div>
         </div>
