@@ -353,7 +353,7 @@ body::after {
     height: 54px;
 }
 
-/* Callout bubble — to the left of the button, vertically centred */
+/* Callout bubble - to the left of the button, vertically centred */
 .chat-callout {
     position: absolute;
     top: 50%;
@@ -376,7 +376,7 @@ body::after {
     75%      { transform: translateY(calc(-50% + 5px)); }
 }
 
-/* Chat panel — pops up above the button */
+/* Chat panel - pops up above the button */
 .chat-panel {
     position: absolute;
     bottom: calc(100% + 12px);
@@ -553,7 +553,7 @@ body::after {
     .mobile-hide { display: none !important; }
     /* collapse side padding on mobile so nothing hugs the edge */
     section, nav, footer { padding-left: 1.25rem !important; padding-right: 1.25rem !important; }
-    /* nav's padding lives on the inner container — neutralise it so the
+    /* nav's padding lives on the inner container - neutralise it so the
        logo lines up with the section content instead of sitting 4rem in */
     nav > div { padding-left: 0 !important; padding-right: 0 !important; }
     .purple-divider { margin-left: 1.25rem !important; margin-right: 1.25rem !important; }

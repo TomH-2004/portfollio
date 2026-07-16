@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>LXC Host Manager — Tom Heddle</title>
+    <title>LXC Host Manager - Tom Heddle</title>
     @vite(['resources/css/app.css', 'resources/js/app.js'])
     <style>
         /* ─── Demo terminal ─── */
@@ -119,7 +119,7 @@
                 padding: 1rem;
                 font-size: .72rem;
                 /* long command output / the `list` grid can be wider than the
-                   screen — let the terminal scroll sideways rather than clip */
+                   screen - let the terminal scroll sideways rather than clip */
                 overflow-x: auto;
             }
             .demo-input-row { padding: .6rem 1rem; gap: .4rem; }
@@ -164,7 +164,7 @@
         </h1>
         <p class="text-[1rem] leading-[1.75] text-[#9ca3af] max-w-[600px] mb-6">
             Infrastructure automation system that consumes messages from a RabbitMQ queue and executes
-            provisioning scripts on a Linux server — creating containers, configuring networking,
+            provisioning scripts on a Linux server - creating containers, configuring networking,
             installing software, and managing SSL certificates entirely through message-driven commands.
         </p>
         <div class="flex gap-2 flex-wrap">
@@ -205,14 +205,14 @@
             </p>
             <p>
                 Each container also lives in isolation from the others, which is exactly what
-                you want for a hosting environment — one tenant can't affect another's file
+                you want for a hosting environment - one tenant can't affect another's file
                 system or processes. But isolation doesn't mean homogeneity is free. Without
                 automation, containers drift: slightly different permissions here, a missing
                 package there, a cert renewed on one host but not another.
             </p>
             <p>
                 The answer is to reduce every provisioning action to a single, atomic operation
-                — one that runs identically every time, whether triggered by a control panel,
+                - one that runs identically every time, whether triggered by a control panel,
                 an API, or a developer's terminal.
             </p>
         </div>
@@ -226,7 +226,7 @@
                     <p class="text-[#f0f0f0] font-semibold text-sm mb-1">Provisioning from scratch takes 20+ minutes</p>
                     <p class="text-[#9ca3af] text-xs leading-[1.7]">
                         Cloning a template, writing netplan YAML, pushing it to the container,
-                        restarting networking, and verifying connectivity — manually, every time.
+                        restarting networking, and verifying connectivity - manually, every time.
                     </p>
                 </div>
             </div>
@@ -260,7 +260,7 @@
                 <div>
                     <p class="text-[#f0f0f0] font-semibold text-sm mb-1">App installs are repetitive and version-sensitive</p>
                     <p class="text-[#9ca3af] text-xs leading-[1.7]">
-                        Installing Laravel isn't one command — it's Composer, symlinking, SQLite,
+                        Installing Laravel isn't one command - it's Composer, symlinking, SQLite,
                         migrations, permissions, and restarting PHP-FPM. Every framework has its own
                         multi-step ritual.
                     </p>
@@ -298,7 +298,7 @@
             </div>
             <p>
                 The consumer parses the verb and routes to the matching compiled Go binary.
-                Each script handles a single concern — from cloning an LXC container template
+                Each script handles a single concern - from cloning an LXC container template
                 to configuring iptables port-forward rules on a proxy server over SSH.
             </p>
             <p>
@@ -322,7 +322,7 @@
                     <span class="t-hl">RabbitMQ</span><span class="text-[#4b5563]"> (amqp://host:5672)</span>
                 </div>
                 <div class="pl-4 text-[#374151]">↓  queue: lxc_commands</div>
-                <div class="pl-4"><span class="t-success">consumer.go</span><span class="text-[#4b5563]"> — message router</span></div>
+                <div class="pl-4"><span class="t-success">consumer.go</span><span class="text-[#4b5563]"> - message router</span></div>
                 <div class="mt-2 pl-8 text-[#4b5563]">├─ <span class="t-hl">lxcmanagement/</span></div>
                 <div class="pl-12 text-[#3b0764] text-[.67rem]">createlxc  deletelxc  lxcaction</div>
                 <div class="pl-12 text-[#3b0764] text-[.67rem]">sslgen  sftp</div>
@@ -349,7 +349,7 @@
             Interactive <span class="gradient-text">terminal</span>
         </h2>
         <p class="text-[#9ca3af] text-sm">
-            Simulated consumer — try the suggested commands or type your own.
+            Simulated consumer - try the suggested commands or type your own.
             Use ↑↓ for history.
         </p>
     </div>
@@ -421,7 +421,7 @@
         <div class="skill-group">
             <p class="font-mono text-[.7rem] text-[#a855f7] tracking-widest uppercase mb-3">Language</p>
             <p class="text-[#f0f0f0] font-semibold mb-1">Go</p>
-            <p class="text-[#9ca3af] text-xs leading-[1.6]">Consumer and all provisioning scripts compiled to standalone binaries — no runtime deps on the host.</p>
+            <p class="text-[#9ca3af] text-xs leading-[1.6]">Consumer and all provisioning scripts compiled to standalone binaries - no runtime deps on the host.</p>
         </div>
 
         <div class="skill-group">
@@ -451,7 +451,7 @@
         <div class="skill-group">
             <p class="font-mono text-[.7rem] text-[#a855f7] tracking-widest uppercase mb-3">Web stack</p>
             <p class="text-[#f0f0f0] font-semibold mb-1">Apache2 + PHP-FPM</p>
-            <p class="text-[#9ca3af] text-xs leading-[1.6]">Installed on containers on demand — Laravel, WordPress, or CodeIgniter with a single queue message.</p>
+            <p class="text-[#9ca3af] text-xs leading-[1.6]">Installed on containers on demand - Laravel, WordPress, or CodeIgniter with a single queue message.</p>
         </div>
 
     </div>
@@ -610,7 +610,7 @@
 
     // ─── Validation ───────────────────────────────────────────────────
     function requireName(name, usage) {
-        if (!name) { line(`<span class="t-err">error: missing name= argument${usage ? ' — ' + usage : ''}</span>`); return false; }
+        if (!name) { line(`<span class="t-err">error: missing name= argument${usage ? ' - ' + usage : ''}</span>`); return false; }
         return true;
     }
     function requireExists(name) {
@@ -621,7 +621,7 @@
     function requireRunning(name) {
         if (!requireExists(name)) return false;
         if (containers.get(name).status !== 'running') {
-            line(`<span class="t-err">error: '<span class="lxc-val">${esc(name)}</span>' is stopped — try: start name=${esc(name)}</span>`);
+            line(`<span class="t-err">error: '<span class="lxc-val">${esc(name)}</span>' is stopped - try: start name=${esc(name)}</span>`);
             return false;
         }
         return true;
@@ -669,13 +669,13 @@
             case 'sslgen':        await cmdSslgen(args);              break;
             case 'pubswap':       await cmdPubswap(args);             break;
             case 'clear':         outputEl.innerHTML = '';            break;
-            default: line(`<span class="t-err">unknown command: ${esc(verb)} — try 'help'</span>`);
+            default: line(`<span class="t-err">unknown command: ${esc(verb)} - try 'help'</span>`);
         }
     }
 
     async function cmdHelp() {
         await lines([
-            [0,  `<span class="t-hl">LXC Host Manager — available commands</span>`],
+            [0,  `<span class="t-hl">LXC Host Manager - available commands</span>`],
             [50, `<span class="t-comment">──────────────────────────────────────────────────────────</span>`],
             [40, `<span style="color:#4b5563">  ping                             test consumer connectivity</span>`],
             [40, `<span style="color:#4b5563">  list | ps                        show all containers &amp; state</span>`],
@@ -695,13 +695,13 @@
     async function cmdPing() {
         await lines([
             [0,   `<span class="lxc-routing">[*] routing → ping handler</span>`],
-            [280, `<span class="lxc-ok">✓ pong — consumer alive  [0ms]</span>`],
+            [280, `<span class="lxc-ok">✓ pong - consumer alive  [0ms]</span>`],
         ]);
     }
 
     async function cmdList() {
         if (containers.size === 0) {
-            line(`<span class="t-comment"># no containers — try: create name=mysite-co-uk ipv4=10.1.0.24 gateway=10.1.0.1</span>`);
+            line(`<span class="t-comment"># no containers - try: create name=mysite-co-uk ipv4=10.1.0.24 gateway=10.1.0.1</span>`);
             return;
         }
         const cols = 'display:grid;grid-template-columns:175px 90px 130px 1fr;font-size:.77rem';
@@ -712,7 +712,7 @@
             const installed = [...c.installed];
             if (c.mysql) installed.push('mysql');
             if (c.sftp)  installed.push(`sftp:${c.sftpPort}`);
-            line(`<div style="${cols}"><span class="lxc-val">${esc(name)}</span><span style="color:${sc}">${esc(c.status)}</span><span style="color:#9ca3af">${esc(c.ipv4)}</span><span style="color:#6b7280">${esc(installed.join(', ') || '—')}</span></div>`);
+            line(`<div style="${cols}"><span class="lxc-val">${esc(name)}</span><span style="color:${sc}">${esc(c.status)}</span><span style="color:#9ca3af">${esc(c.ipv4)}</span><span style="color:#6b7280">${esc(installed.join(', ') || '-')}</span></div>`);
         }
     }
 
@@ -739,7 +739,7 @@
             [450, `<span class="lxc-indent">detecting apache virtualhost</span>`],
             [380, `<span class="lxc-indent">configuring .well-known/acme-challenge</span>`],
             [550, `<span class="lxc-indent">certbot HTTP-01 challenge … <span class="lxc-step">valid ✓</span></span>`],
-            [750, `<span class="lxc-indent">cert issued — valid 90 days</span>`],
+            [750, `<span class="lxc-indent">cert issued - valid 90 days</span>`],
             [480, `<span class="lxc-indent">certs transferred to proxy server ✓</span>`],
             [380, `<span class="lxc-ok">✓ container <span class="lxc-val">${esc(name)}</span> ready  [12.4s]</span>`],
         ]);
@@ -767,7 +767,7 @@
         const c = containers.get(name);
         if (action === 'start'   && c.status === 'running') { line(`<span class="t-err">error: '<span class="lxc-val">${esc(name)}</span>' is already running</span>`); return; }
         if (action === 'stop'    && c.status === 'stopped') { line(`<span class="t-err">error: '<span class="lxc-val">${esc(name)}</span>' is already stopped</span>`); return; }
-        if (action === 'restart' && c.status === 'stopped') { line(`<span class="t-err">error: '<span class="lxc-val">${esc(name)}</span>' is stopped — start it first</span>`); return; }
+        if (action === 'restart' && c.status === 'stopped') { line(`<span class="t-err">error: '<span class="lxc-val">${esc(name)}</span>' is stopped - start it first</span>`); return; }
         const past = { start: 'started', stop: 'stopped', restart: 'restarted' }[action];
         await lines([
             [0,   `<span class="lxc-routing">[*] routing → scripts/lxcmanagement/lxcaction</span>`],
@@ -784,7 +784,7 @@
         await lines([
             [0,   `<span class="lxc-routing">[*] lxc exec ${esc(name)} bash</span>`],
             [300, `<span class="lxc-step">[+] attaching to container shell</span>`],
-            [500, `<span class="lxc-ok">✓ connected  —  type 'exit' to return to host</span>`],
+            [500, `<span class="lxc-ok">✓ connected  -  type 'exit' to return to host</span>`],
         ]);
         currentContainer = name;
         updateUI();
@@ -876,7 +876,7 @@
                 [180,`<span class="lxc-step">[+] iptables FORWARD      allow established</span>`],
                 [180,`<span class="lxc-step">[+] iptables POSTROUTING  masquerade</span>`],
                 [380,`<span class="lxc-step">[+] netfilter-persistent save</span>`],
-                [350,`<span class="lxc-ok">✓ sftp enabled — connect on port <span class="lxc-val">${port}</span></span>`],
+                [350,`<span class="lxc-ok">✓ sftp enabled - connect on port <span class="lxc-val">${port}</span></span>`],
             ]);
             c.sftp = true; c.sftpPort = port;
         } else if (sub === 'disable') {
@@ -903,7 +903,7 @@
             [380,`<span class="lxc-step">[+] configuring .well-known/acme-challenge</span>`],
             [480,`<span class="lxc-step">[+] certbot certonly --webroot -d ${esc(domain)}</span>`],
             [850,`<span class="lxc-indent">HTTP-01 challenge … <span class="lxc-step">valid ✓</span></span>`],
-            [580,`<span class="lxc-indent">cert issued — valid 90 days</span>`],
+            [580,`<span class="lxc-indent">cert issued - valid 90 days</span>`],
             [480,`<span class="lxc-step">[+] scp certs to proxy server</span>`],
             [450,`<span class="lxc-ok">✓ ssl active: <span class="lxc-val">${esc(domain)}</span></span>`],
         ]);
@@ -1017,7 +1017,7 @@
 
     async function cmdContainerHelp() {
         await lines([
-            [0, `<span class="t-hl">container shell — available commands</span>`],
+            [0, `<span class="t-hl">container shell - available commands</span>`],
             [50,`<span class="t-comment">─────────────────────────────────────────────────────</span>`],
             [40,`<span style="color:#4b5563">  ping [host]       test network connectivity</span>`],
             [40,`<span style="color:#4b5563">  ip addr           show network interfaces</span>`],
@@ -1041,11 +1041,11 @@
     async function boot() {
         busy = true;
         await lines([
-            [0,  `<span class="t-comment"># LXC Host Manager — consumer.go</span>`],
+            [0,  `<span class="t-comment"># LXC Host Manager - consumer.go</span>`],
             [300,`<span style="color:#4b5563">amqp  connecting to rabbitmq://10.0.0.1:5672</span>`],
-            [700,`<span class="t-success">✓ connected — exchange: lxc_direct  queue: lxc_commands</span>`],
-            [350,`<span class="t-success">✓ consumer ready — awaiting messages</span>`],
-            [200,`<span class="t-comment"># type 'help' for commands — 'create' to provision a container</span>`],
+            [700,`<span class="t-success">✓ connected - exchange: lxc_direct  queue: lxc_commands</span>`],
+            [350,`<span class="t-success">✓ consumer ready - awaiting messages</span>`],
+            [200,`<span class="t-comment"># type 'help' for commands - 'create' to provision a container</span>`],
         ]);
         busy = false;
     }

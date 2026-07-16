@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Tom Heddle — Software Engineer</title>
+    <title>Tom Heddle - Software Engineer</title>
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
 <body>
@@ -58,7 +58,7 @@
         {{-- mini terminal teaser --}}
         <div class="mt-14 font-mono text-xs text-[#4b5563] flex flex-col gap-1 select-none">
             <span><span class="t-prompt">~$</span> <span class="text-[#9ca3af]">whoami</span></span>
-            <span class="pl-4 text-[#22d3a0]">tom — software engineer</span>
+            <span class="pl-4 text-[#22d3a0]">tom - software engineer</span>
             <span><span class="t-prompt">~$</span> <span class="text-[#9ca3af]">cat skills.json | jq '.languages[]'</span></span>
             <span class="pl-4 text-[#c084fc]">"PHP" "Go" "Python" "SQL" "Rust"</span>
             <span><span class="t-prompt">~$</span> <span class="t-cursor"></span></span>
@@ -85,7 +85,7 @@
             </p>
             <p>
                 My background spans building REST and GraphQL APIs, designing relational schemas, and deploying
-                containerised services. I like the work that happens below the surface — the logic that makes
+                containerised services. I like the work that happens below the surface - the logic that makes
                 products reliable and fast.
             </p>
             <p>
@@ -187,7 +187,7 @@
                 <div class="project-summary">
                     <div>
                         <p class="text-[.95rem] font-semibold text-[#f0f0f0]">StockShark</p>
-                        <p class="text-[.78rem] text-[#9ca3af] mt-[2px]">A 2700+ rated chess engine written in Rust</p>
+                        <p class="text-[.78rem] text-[#9ca3af] mt-[2px]">A ~2460 Elo chess engine written in Rust, SPRT-tested against Stockfish</p>
                     </div>
                     <div class="flex items-center gap-3">
                         <div class="flex gap-1.5 flex-wrap justify-end">

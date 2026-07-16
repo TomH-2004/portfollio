@@ -156,8 +156,8 @@ if (chatToggle) {
     if (!canvas) return;
     const ctx = canvas.getContext('2d');
 
-    const CELL     = 12;      // px per cell — slightly larger so patterns read clearly
-    const INTERVAL = 150;     // ms between steps — slower, more contemplative
+    const CELL     = 12;      // px per cell - slightly larger so patterns read clearly
+    const INTERVAL = 150;     // ms between steps - slower, more contemplative
     const DENSITY  = 0.08;    // sparse initial seeding
 
     let cols, rows;
@@ -246,7 +246,7 @@ if (chatToggle) {
             }
         }
 
-        // Vignette — suppresses the CA in the centre, lets it breathe at the edges
+        // Vignette - suppresses the CA in the centre, lets it breathe at the edges
         ctx.fillStyle = vignette;
         ctx.fillRect(0, 0, canvas.width, canvas.height);
     }
